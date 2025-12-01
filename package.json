@@ -47,7 +47,7 @@
     "@shopify/app-bridge-react": "^4.1.6",
     "@shopify/polaris": "^12.0.0",
     "@shopify/shopify-app-remix": "^3.7.0",
-    "@shopify/shopify-app-session-storage-prisma": "^6.0.0",
+    "@shopify/shopify-app-session-storage-prisma": "^7.0.2",
     "bullmq": "^4.15.0",
     "chart.js": "^4.4.1",
     "googleapis": "^129.0.0",
